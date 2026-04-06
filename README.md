@@ -22,19 +22,18 @@ The project demonstrates **multi-threading, file I/O, STL, OOP, and CLI interfac
 
 ---
 
-## 📁 File Structure
+## Project Structure
+
+```text
 FileSearchEngine/
-│
 ├── include/
-│ └── FileSearchEngine.h
-│
+│   └── FileSearchEngine.h   # Header file with class declarations
 ├── src/
-│ ├── FileSearchEngine.cpp
-│ └── main.cpp
-│
-├── Makefile
-├── README.md
-└── .gitignore
+│   ├── FileSearchEngine.cpp # Implementation of search logic
+│   └── main.cpp             # Entry point and CLI handling
+├── Makefile                 # Build system configuration
+├── .gitignore               # Files to be excluded from Git
+└── README.md                # Project documentation
 
 
 ## ⚙️ How to Build & Run
