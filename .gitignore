@@ -1,0 +1,35 @@
+# Compiled object files, executables, libraries
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.dll
+*.a
+
+# Build directories
+build/
+bin/
+Debug/
+Release/
+
+# IDE / Editor folders
+.vscode/
+*.code-workspace
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# CMake / Make generated files (if used)
+CMakeCache.txt
+CMakeFiles/
+Makefile.user
+cmake_install.cmake
